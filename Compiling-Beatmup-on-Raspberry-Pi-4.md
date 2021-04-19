@@ -88,9 +88,3 @@ Test the app on an image. Same as above.
 In case of error "Cannot get DRM resources", setting the DRI device from `card1` to `card0` before running any app may help:
 
     export BEATMUP_DRI_DEVICE=/dev/dri/card0
-
-## Other Pi models prior to 4
-
-On other models prior to Raspberry Pi 4 only EGL backend is supported. With the rest remaining the same, the corresponding cmake build command to run from a clean build folder is:
-
-    cmake -DUSE_EGL=ON -DUSE_BRCM_LIBS=ON -DGLES_VERSION=20 ..
