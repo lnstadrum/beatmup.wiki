@@ -40,7 +40,7 @@ Only need CMake and EGL libs.
 Build [X2 app](https://medium.com/analytics-vidhya/inferring-a-super-resolution-neural-network-on-raspberry-pi-gpu-89b5456d21ef):
 
     mkdir build && cd build
-    cmake -DUSE_EGL_DRM=ON -DGLES_VERSION=20 ..
+    cmake -DUSE_EGL=ON -DUSE_BRCM_LIBS=ON -DGLES_VERSION=20 ..
     make -j4 X2
 
 
