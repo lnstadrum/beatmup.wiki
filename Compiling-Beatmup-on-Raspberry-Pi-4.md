@@ -1,4 +1,4 @@
-Beatmup is an easy thing to compile on Raspberry Pi. The only thing to care about is the set of flags to pass to `cmake`. This page provides a detailed instruction.
+Beatmup is an easy thing to compile on Raspberry Pi. The only thing to care about is the set of flags to pass to `cmake`. This page provides a very detailed instruction on how to get Beatmup working from scratch on a new computer.
 
 Hardware tested: Raspberry Pi 4 rev 1.2, 4 GB RAM
 Software tested: Raspberry Pi OS with desktop,
