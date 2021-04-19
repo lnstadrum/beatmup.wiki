@@ -10,7 +10,7 @@ Software tested: Raspberry Pi OS with desktop,
 
 Few other previous releases of Raspberry Pi OS/Raspbian worked in the same way as well.
 
-### Flash an SD card with the OS image.
+### Flash an SD card with the OS image
 
 Nothing special here.
 
