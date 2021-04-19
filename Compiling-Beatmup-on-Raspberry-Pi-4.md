@@ -1,7 +1,5 @@
 Beatmup is an easy thing to compile on Raspberry Pi. The only thing to care about is the set of flags to pass to `cmake`. This page provides a detailed instruction.
 
-## Raspberry Pi 4
-
 Hardware tested: Raspberry Pi 4 rev 1.2, 4 GB RAM
 Software tested: Raspberry Pi OS with desktop,
  *  Release date: March 4th 2021
